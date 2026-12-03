@@ -1,0 +1,5 @@
+#adding numbers of 2 digit number(i.e 21=1+2=3)
+num=int(input("enter a 2 digit number:"))
+num=str(num)
+sum=int(num[0])+int(num[1])
+print(sum)
